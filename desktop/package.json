@@ -1,0 +1,16 @@
+{
+  "name": "mirage-phone-desktop",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Mirage Phone standalone desktop app (offline mode)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:web": "node build-web.mjs",
+    "dist": "npm run build:web && electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  }
+}

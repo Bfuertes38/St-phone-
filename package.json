@@ -1,0 +1,26 @@
+{
+  "name": "st-mirage-phone",
+  "version": "1.6.5",
+  "private": true,
+  "type": "module",
+  "description": "SillyTavern Virtual Phone Extension - Mirage Phone",
+  "scripts": {
+    "test": "node --test test/",
+    "serve": "node tools/serve.mjs",
+    "shot": "node tools/shot.mjs"
+  },
+  "keywords": [
+    "sillytavern",
+    "sillytavern-extension",
+    "phone-ui"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jbozhang61-byte/st-mirage-phone.git"
+  },
+  "homepage": "https://github.com/jbozhang61-byte/st-mirage-phone#readme",
+  "bugs": {
+    "url": "https://github.com/jbozhang61-byte/st-mirage-phone/issues"
+  }
+}

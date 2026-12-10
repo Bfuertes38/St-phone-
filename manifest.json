@@ -1,0 +1,14 @@
+{
+  "display_name": "Mirage Phone",
+  "loading_order": 60,
+  "requires": [],
+  "optional": [],
+  "dependencies": [],
+  "js": "index.js",
+  "css": "css/index.css",
+  "author": "Mirage Phone",
+  "version": "1.6.5",
+  "auto_update": true,
+  "minimum_client_version": "1.13.0",
+  "description": "A virtual smartphone inside SillyTavern: Messages, Moments, Contacts, Photos, Notes, Wallet, Weather, and Settings. Characters chat with you on the phone with two-way story sync."
+}

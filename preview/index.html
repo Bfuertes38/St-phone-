@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Mirage Phone · Preview</title>
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="stylesheet" href="./preview.css">
+</head>
+<body>
+    <div class="stage">
+        <header class="stage__bar">
+            <span class="dot"></span>
+            <span class="stage__title">SillyTavern · A Winter Night in Old Town</span>
+            <span class="stage__right">Character · Julian</span>
+        </header>
+        <main class="stage__chat">
+            <div class="bubble them">
+                <span class="who">Julian</span>
+                It's snowing outside. If you're not home yet, stop by my shop for a bit.
+                <em>(Turns on the porch light)</em>
+            </div>
+            <div class="bubble me">On my way, the snow is pretty heavy.</div>
+            <div class="bubble them">
+                <span class="who">Julian</span>
+                Left the porch light on for you. Watch your step.</div>
+            </div>
+            <div class="stage__hint">Story messages continue here… Mirage Phone is in the bottom-right corner.</div>
+        </main>
+        <footer class="stage__input">
+            <span>Type a message…</span>
+            <b>Send</b>
+        </footer>
+    </div>
+    <div id="boot-error" style="position:fixed;left:12px;top:12px;z-index:99999;max-width:56vw;white-space:pre-wrap;font:12px/1.5 monospace;color:#ffb4b4;background:rgba(60,0,0,.85);padding:8px 12px;border-radius:8px"></div>
+    <script>
+        window.addEventListener('error', function (event) {
+            document.getElementById('boot-error').textContent += 'ERROR: ' + event.message + ' @ ' + (event.filename || '') + ':' + (event.lineno || '') + '\n';
+        });
+        window.addEventListener('unhandledrejection', function (event) {
+            document.getElementById('boot-error').textContent += 'REJECT: ' + (event.reason && (event.reason.stack || event.reason.message) || event.reason) + '\n';
+        });
+    </script>
+    <script type="module" src="./app.js"></script>
+</body>
+</html>

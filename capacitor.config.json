@@ -1,0 +1,8 @@
+{
+  "appId": "com.mirage.phone",
+  "appName": "Mirage Phone",
+  "webDir": "desktop/www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
